@@ -1,3 +1,4 @@
+
 name: Build Smart Career Hub APK
 
 on:
@@ -5,6 +6,9 @@ on:
   push:
     branches:
       - main
+
+permissions:
+  contents: read
 
 jobs:
   build:
@@ -25,8 +29,7 @@ jobs:
         with:
           gradle-version: '8.7'
 
-  
-      - name: Build debug APK
+      - name: Build APK
         run: gradle assembleDebug
 
       - name: Upload APK
