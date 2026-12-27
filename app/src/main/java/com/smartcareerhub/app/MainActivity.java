@@ -54,7 +54,7 @@ public class MainActivity extends Activity {
 
         AdView ad = new AdView(this);
         ad.setAdSize(AdSize.BANNER);
-        ad.setAdUnitId("ca-app-pub-3940256099942544/6300978111");
+        ad.setAdUnitId("ca-app-pub-1040230951031977/5616593958");
         root.addView(ad);
         ad.loadAd(new AdRequest.Builder().build());
 
